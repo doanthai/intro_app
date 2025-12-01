@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '320405653530',
     projectId: 'quoc-khanh-uniform',
     storageBucket: 'quoc-khanh-uniform.firebasestorage.app',
-    iosBundleId: 'com.example.orgApp',
+    iosBundleId: 'com.qk.intro',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
@@ -60,7 +60,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '320405653530',
     projectId: 'quoc-khanh-uniform',
     storageBucket: 'quoc-khanh-uniform.firebasestorage.app',
-    iosBundleId: 'com.example.orgApp',
+    iosBundleId: 'com.qk.intro',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
