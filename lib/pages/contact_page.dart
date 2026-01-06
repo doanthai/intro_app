@@ -100,9 +100,9 @@ class _ContactPageState extends State<ContactPage> {
       ),
       _ContactItem(
         label: l10n.contactEmail,
-        value: 'info@quockhanhuniform.com',
+        value: 'sharkdive05@gmail.com',
         icon: Icons.mail,
-        uri: Uri.parse('mailto:info@quockhanhuniform.com'),
+        uri: Uri.parse('mailto:sharkdive05@gmail.com'),
       ),
       _ContactItem(
         label: l10n.contactAddress,
@@ -118,15 +118,6 @@ class _ContactPageState extends State<ContactPage> {
         icon: Icons.access_time,
       ),
     ];
-
-    if (!_hasAutoFocused) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) {
-          _hasAutoFocused = true;
-          FocusScope.of(context).requestFocus(_nameFocusNode);
-        }
-      });
-    }
 
     return SingleChildScrollView(
       padding: padding,
